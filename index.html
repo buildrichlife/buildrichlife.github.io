@@ -17,7 +17,7 @@
 }
 
 body {
-  background: #0B0B0B;
+  background: radial-gradient(circle at top, rgba(212,175,55,0.15), #0B0B0B 60%);
   color: #fff;
   overflow-x: hidden;
 }
@@ -26,29 +26,20 @@ html {
   scroll-behavior: smooth;
 }
 
-/* NAVBAR */
+/* NAV */
 .nav {
   position: fixed;
-  top: 0;
   width: 100%;
+  top: 0;
   padding: 15px 20px;
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  background: rgba(0,0,0,0.7);
+  background: rgba(0,0,0,0.6);
   backdrop-filter: blur(10px);
-  z-index: 1000;
 }
 
 .nav h2 {
   color: #D4AF37;
-}
-
-.nav a {
-  color: #fff;
-  text-decoration: none;
-  margin-left: 15px;
-  font-size: 14px;
 }
 
 /* HERO */
@@ -58,18 +49,17 @@ html {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
   padding: 20px;
+  text-align: center;
 }
 
 .hero img {
   width: 90px;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
 .hero h1 {
-  font-size: 36px;
-  max-width: 600px;
+  font-size: 42px;
 }
 
 .hero span {
@@ -77,7 +67,7 @@ html {
 }
 
 .hero p {
-  margin-top: 15px;
+  margin-top: 10px;
   color: #aaa;
 }
 
@@ -88,28 +78,17 @@ html {
   margin: 10px;
   text-decoration: none;
   font-weight: 600;
-  transition: 0.3s;
-  display: inline-block;
 }
 
 .btn-primary {
   background: linear-gradient(135deg, #D4AF37, #FFD700);
   color: #000;
-  box-shadow: 0 0 20px rgba(212,175,55,0.5);
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(212,175,55,0.6);
 }
 
 .btn-outline {
   border: 1px solid #D4AF37;
   color: #D4AF37;
-}
-
-.btn-outline:hover {
-  background: #D4AF37;
-  color: #000;
 }
 
 /* SECTIONS */
@@ -121,28 +100,23 @@ html {
 }
 
 .section h2 {
-  margin-bottom: 20px;
   font-size: 26px;
+  margin-bottom: 20px;
 }
 
 .section p {
   color: #ccc;
-  line-height: 1.6;
 }
 
-ul {
-  margin-top: 15px;
-}
-
-li {
+ul li {
   margin-bottom: 10px;
 }
 
 /* ANIMATION */
 .fade {
   opacity: 0;
-  transform: translateY(30px);
-  transition: 0.6s ease;
+  transform: translateY(40px);
+  transition: 0.6s;
 }
 
 .fade.show {
@@ -159,7 +133,6 @@ footer {
 
 footer a {
   color: #D4AF37;
-  text-decoration: none;
 }
 
 </style>
@@ -167,19 +140,12 @@ footer a {
 
 <body>
 
-<!-- NAV -->
 <div class="nav">
   <h2>BuildRichLife</h2>
-  <div>
-    <a href="#start">Start</a>
-    <a href="#system">System</a>
-    <a href="#earn">Earn</a>
-  </div>
 </div>
 
-<!-- HERO -->
 <section class="hero">
-  <img src="https://drive.google.com/uc?export=view&id=1UIhsLXWEXkNQ-Vt0o33r0oaoac4nFAWF" style="width:90px; margin-bottom:20px;">
+  <img src="https://drive.google.com/uc?export=view&id=1UIhsLXWEXkNQ-Vt0o33r0oaoac4nFAWF">
 
   <h1>Build Your <span>Rich Life</span> Using Instagram</h1>
   <p>Start from zero. No experience needed.</p>
@@ -190,10 +156,8 @@ footer a {
   </div>
 </section>
 
-<!-- PROBLEM -->
 <section id="start" class="section fade">
   <h2>Why Most People Stay Broke</h2>
-  <p>Most people:</p>
   <ul>
     <li>Watch content but never act</li>
     <li>Depend on one income</li>
@@ -202,72 +166,46 @@ footer a {
   <p>No system = no results.</p>
 </section>
 
-<!-- SYSTEM -->
-<section id="system" class="section fade">
+<section class="section fade">
   <h2>Simple 4-Step System</h2>
   <ul>
     <li>Create a theme Instagram page</li>
-    <li>Post 2–3 reels daily</li>
-    <li>Use strong hooks + trending audio</li>
+    <li>Post daily reels</li>
+    <li>Use hooks + trends</li>
     <li>Turn attention into income</li>
   </ul>
 </section>
 
-<!-- EARNING -->
-<section id="earn" class="section fade">
-  <h2>How Beginners Start Earning</h2>
-  <ul>
-    <li>Sell a simple digital guide</li>
-    <li>Promote affiliate products</li>
-    <li>Offer small services</li>
-  </ul>
-  <p>No big investment needed.</p>
-</section>
-
-<!-- CONTENT -->
 <section class="section fade">
-  <h2>5 Reel Ideas You Can Use Today</h2>
+  <h2>Start Earning</h2>
   <ul>
-    <li>If you're tired of being broke, watch this</li>
-    <li>Nobody tells you this about money</li>
-    <li>This is why people stay poor</li>
-    <li>You’re one skill away from this life</li>
-    <li>This mindset changed everything</li>
+    <li>Sell digital products</li>
+    <li>Affiliate marketing</li>
+    <li>Small services</li>
   </ul>
 </section>
 
-<!-- REALITY -->
 <section class="section fade">
   <h2>This Is Not Luck</h2>
-  <p>This works only if:</p>
-  <ul>
-    <li>You stay consistent</li>
-    <li>You post daily</li>
-    <li>You don’t quit</li>
-  </ul>
+  <p>Consistency + discipline = results.</p>
 </section>
 
-<!-- CTA -->
 <section class="section fade" style="text-align:center;">
   <h2>Ready to Start?</h2>
-  <p>If you're serious, message me now.</p>
-  <a href="https://ig.me/m/build.richlife" class="btn btn-primary">DM Me "HELP"</a>
+  <a href="https://ig.me/m/build.richlife" class="btn btn-primary">DM "HELP"</a>
 </section>
 
-<!-- FOOTER -->
 <footer>
   Follow @build.richlife<br>
   <a href="https://instagram.com/build.richlife">Instagram</a>
 </footer>
 
 <script>
-const fades = document.querySelectorAll('.fade');
-
+const f = document.querySelectorAll('.fade');
 window.addEventListener('scroll', () => {
-  fades.forEach(fade => {
-    const top = fade.getBoundingClientRect().top;
-    if(top < window.innerHeight - 50){
-      fade.classList.add('show');
+  f.forEach(el => {
+    if(el.getBoundingClientRect().top < window.innerHeight - 50){
+      el.classList.add('show');
     }
   });
 });
